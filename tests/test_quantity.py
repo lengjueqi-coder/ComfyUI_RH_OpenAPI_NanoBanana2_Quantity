@@ -23,7 +23,7 @@ base = importlib.import_module(f"{package_name}.core.base")
 
 
 class QuantityTests(unittest.TestCase):
-    def test_nano_banana2_nodes_expose_quantity(self):
+    def test_requested_image_nodes_expose_quantity(self):
         with REGISTRY_PATH.open("r", encoding="utf-8") as handle:
             registry = json.load(handle)
         by_class = {model["class_name"]: model for model in registry}
@@ -33,6 +33,10 @@ class QuantityTests(unittest.TestCase):
             "RhartImageNG31FlashImageToImage",
             "RhartImageNG31FlashOfficialTextToImage",
             "RhartImageNG31FlashOfficialImageToImage",
+            "RhartImageG2ImageToImage",
+            "RhartImageG2TextToImage",
+            "RhartImageG2OfficialTextToImage",
+            "RhartImageG2OfficialImageToImage",
         ):
             with self.subTest(class_name=class_name):
                 node_class = node_factory.create_node_class(by_class[class_name])

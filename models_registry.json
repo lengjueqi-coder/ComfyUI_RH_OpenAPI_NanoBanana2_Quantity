@@ -26775,6 +26775,7 @@
   },
   {
     "class_name": "RhartImageG2ImageToImage",
+    "supports_quantity": true,
     "display_name": "RH 全能图片G-2.0-图生图-低价渠道版",
     "name_cn": "全能图片G-2.0-图生图-低价渠道版",
     "name_en": "gpt-image-2.0/edit-channel-low-price",
@@ -26903,6 +26904,7 @@
   },
   {
     "class_name": "RhartImageG2TextToImage",
+    "supports_quantity": true,
     "display_name": "RH 全能图片G-2.0-文生图-低价渠道版",
     "name_cn": "全能图片G-2.0-文生图-低价渠道版",
     "name_en": "gpt-image-2.0/text-to-image-channel-low-price",
@@ -27130,6 +27132,7 @@
   },
   {
     "class_name": "RhartImageG2OfficialTextToImage",
+    "supports_quantity": true,
     "display_name": "RH 全能图片G-2-文生图-官方稳定版",
     "name_cn": "全能图片G-2-文生图-官方稳定版",
     "name_en": "gpt-image-2/text-to-image-official-stable",
@@ -27260,6 +27263,7 @@
   },
   {
     "class_name": "RhartImageG2OfficialImageToImage",
+    "supports_quantity": true,
     "display_name": "RH 全能图片G-2-图生图-官方稳定版",
     "name_cn": "全能图片G-2-图生图-官方稳定版",
     "name_en": "gpt-image-2/image-to-image-official-stable",

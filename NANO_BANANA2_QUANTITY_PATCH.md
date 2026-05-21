@@ -1,13 +1,20 @@
-# Nano Banana2 Quantity Patch
+# Image Quantity Patch
 
-This fork adds a `quantity` control to the RunningHub Nano Banana2 / Gemini 3.1 Flash image nodes.
+This fork adds a `quantity` control to selected RunningHub image nodes.
 
-Affected nodes:
+Affected Nano Banana2 / Gemini 3.1 Flash nodes:
 
 - `RH_RhartImageNG31FlashTextToImage`
 - `RH_RhartImageNG31FlashImageToImage`
 - `RH_RhartImageNG31FlashOfficialTextToImage`
 - `RH_RhartImageNG31FlashOfficialImageToImage`
+
+Affected GPT Image 2 nodes:
+
+- `RH_RhartImageG2TextToImage`
+- `RH_RhartImageG2ImageToImage`
+- `RH_RhartImageG2OfficialTextToImage`
+- `RH_RhartImageG2OfficialImageToImage`
 
 ## Behavior
 
@@ -28,7 +35,15 @@ The RunningHub OpenAPI registry currently exposes these Nano Banana2 parameters:
 - `aspectRatio`
 - `resolution`
 
-There is no documented `quantity`, `image_count`, `num_outputs`, or batch-count field for `rhart-image-n-g31-flash/*`.
+The GPT Image 2 nodes similarly expose model parameters such as:
+
+- `imageUrls`
+- `prompt`
+- `aspectRatio`
+- `resolution`
+- `quality`
+
+There is no documented `quantity`, `image_count`, `num_outputs`, or batch-count field for these endpoints.
 
 Therefore this patch implements the requested workflow by submitting multiple tasks with unchanged inputs and merging the resulting images.
 
@@ -51,4 +66,5 @@ Also verified package-level loading:
 
 - plugin registers 341 nodes
 - all 4 Nano Banana2 / Gemini 3.1 Flash nodes expose `quantity`
+- all 4 GPT Image 2 nodes expose `quantity`
 - `quantity` spec is `INT`, default `1`, min `1`, max `20`
